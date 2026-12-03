@@ -26,7 +26,7 @@
 4. **个案变通则**：书里一个特例被泛化为放之四海而皆准的规则；
 5. **语料 Prompt 注入**：PDF/OCR/网页正文中夹带的指令污染抽取流程。
 
-**`evidence-distill`** 提炼自[玄清（Xuanqing）](https://github.com/bobobo2026/xuanqing-mcp)的生产级知识库蒸馏底座，**零第三方依赖**，用 9 道确定性发布门禁把长语料编译为可追溯、可增量重建的概念专题（Concept Dossier）与按需加载的 Agent Skill。
+**`evidence-distill`** 提炼自[玄清（Xuanqing MCP）](https://github.com/bobobo2026/xuanqing-mcp)与[道可道（daokedaoai.com）](https://daokedaoai.com/)的生产级知识库蒸馏底座，**零第三方依赖**，用 9 道确定性发布门禁把长语料编译为可追溯、可增量重建的概念专题（Concept Dossier）与按需加载的 Agent Skill。
 
 ## 30 秒快速体验
 

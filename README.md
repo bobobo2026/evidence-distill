@@ -29,7 +29,7 @@ Book-to-Skill compilers (`book-to-skill`, `cangjie-skill`) proved that compiling
 4. **Case Over-Generalization**: One illustrative anecdote gets promoted into a universal rule.
 5. **Document Prompt Injection**: Malicious or noisy instructions inside OCR/PDF/web corpora hijack extraction prompts.
 
-**`evidence-distill`** (extracted and generalized from production provenance pipelines in [Xuanqing](https://github.com/bobobo2026/xuanqing-mcp)) solves all five with **zero runtime dependencies**:
+**`evidence-distill`** (extracted and generalized from production provenance pipelines powering [Xuanqing MCP](https://github.com/bobobo2026/xuanqing-mcp) and [DaoKeDao](https://daokedaoai.com/)) solves all five with **zero runtime dependencies**:
 
 | Capability | Naive RAG | Standard Book-to-Skill | **`evidence-distill`** |
 |---|---|---|---|

@@ -1,0 +1,27 @@
+{
+  "schema_version": "evidence-distill.sources.v1",
+  "sources": [
+    {
+      "source_id": "classic.sanming.vol5.excerpt",
+      "title": "《三命通会》卷五·杂气财官短引文（CC BY-SA 4.0）",
+      "path": "sources/sanming-storage.md",
+      "version": "wikimedia-2026-07-30",
+      "tradition_id": "source-witness.sanming-tonghui",
+      "source_family_id": "family.sanming-tonghui",
+      "rights_scope": "public_cc_by_sa_4_0",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
+    },
+    {
+      "source_id": "classic.ditiansui.excerpt",
+      "title": "《滴天髓阐微》·四库短引文（CC BY-SA 4.0）",
+      "path": "sources/ditiansui-storage.md",
+      "version": "wikimedia-2026-07-30",
+      "tradition_id": "source-witness.ren-tieshao-commentary",
+      "source_family_id": "family.ditiansui-chanwei",
+      "rights_scope": "public_cc_by_sa_4_0",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE"
+    }
+  ]
+}

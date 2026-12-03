@@ -1,0 +1,15 @@
+{
+  "schema_version": "evidence-distill.concepts.v1",
+  "concepts": [
+    {
+      "concept_id": "dist.partition-behavior",
+      "canonical_name": "Network Partition Handling (CP vs AP)",
+      "stable_summary": "System behavior when a network partition prevents synchronous quorum agreement across replicas."
+    },
+    {
+      "concept_id": "dist.conflict-resolution",
+      "canonical_name": "Write Conflict Resolution",
+      "stable_summary": "Mechanisms for reconciling concurrent writes across distributed nodes."
+    }
+  ]
+}

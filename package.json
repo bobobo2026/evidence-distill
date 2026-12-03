@@ -1,0 +1,52 @@
+{
+  "name": "evidence-distill",
+  "version": "0.1.0",
+  "description": "Audit-grade book & long-corpus distillation framework for AI Agents: line-anchored provenance, prompt-injection firewall, multi-school conflict isolation, zero-weight dedup, 9 release gates, and incremental Concept Dossiers.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Xuanqing / bobobo2026",
+  "homepage": "https://github.com/bobobo2026/evidence-distill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bobobo2026/evidence-distill.git"
+  },
+  "keywords": [
+    "agent-skills",
+    "knowledge-distillation",
+    "book-to-skill",
+    "provenance",
+    "rag",
+    "anti-hallucination",
+    "prompt-injection",
+    "claude-code",
+    "cursor",
+    "openclaw",
+    "mcp"
+  ],
+  "bin": {
+    "evidence-distill": "./bin/evidence-distill.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "schemas/",
+    "skills/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo:rfc": "node bin/evidence-distill.mjs run-all --dir examples/engineering-rfcs",
+    "demo:classics": "node bin/evidence-distill.mjs run-all --dir examples/classical-chinese-texts",
+    "verify": "npm test && npm run demo:rfc && npm run demo:classics"
+  }
+}

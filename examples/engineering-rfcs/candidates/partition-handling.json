@@ -1,0 +1,63 @@
+{
+  "schema_version": "evidence-distill.candidate-package.v1",
+  "items": [
+    {
+      "item_id": "item.rfc.cp.refuse-writes",
+      "source_id": "rfc.cp-first",
+      "tradition_id": "school.strict-serializability",
+      "atomic_type": "conditional_rule",
+      "concept_ids": ["dist.partition-behavior"],
+      "statement": "Under strict-serializability design for financial ledgers, minority-side nodes must reject writes during partitions.",
+      "conditions": ["Workload requires linearizable balance invariants (e.g. financial ledger)"],
+      "exceptions": ["Read-only stale snapshots may be served if explicitly labeled stale"],
+      "uncertainty": "low",
+      "risk_labels": ["financial"],
+      "evidence_passage_ids": ["rfc.cp-first.ch.001.p0001"],
+      "supporting_quote": "nodes outside the majority quorum must refuse writes to prevent double-spend anomalies",
+      "review_status": "unreviewed",
+      "included_in_release": false,
+      "executable": false
+    },
+    {
+      "item_id": "item.rfc.cp.chaos-example",
+      "source_id": "rfc.cp-first",
+      "tradition_id": "school.strict-serializability",
+      "atomic_type": "example_observation",
+      "concept_ids": ["dist.partition-behavior"],
+      "statement": "A 2025 staging chaos drill produced 14 duplicate settlement entries during a split-brain test.",
+      "generalizable": false,
+      "uncertainty": "medium",
+      "evidence_passage_ids": ["rfc.cp-first.ch.001.p0002"],
+      "supporting_quote": "caused 14 duplicate settlement entries during a 2025 chaos drill",
+      "review_status": "unreviewed",
+      "included_in_release": false,
+      "executable": false
+    },
+    {
+      "item_id": "item.rfc.ap.accept-writes",
+      "source_id": "rfc.ap-first",
+      "tradition_id": "school.eventual-convergence",
+      "atomic_type": "conditional_rule",
+      "concept_ids": ["dist.partition-behavior", "dist.conflict-resolution"],
+      "statement": "Under eventual-convergence design for edge shopping carts, replicas keep accepting writes and merge via CRDTs after healing.",
+      "conditions": ["State transitions are commutative/CRDT-mergeable and availability outweighs strict linearizability"],
+      "exceptions": ["Not suitable for non-reversible monetary debits"],
+      "uncertainty": "low",
+      "evidence_passage_ids": ["rfc.ap-first.ch.001.p0001"],
+      "supporting_quote": "edge replicas should continue accepting local cart updates and reconcile via CRDT merge",
+      "review_status": "unreviewed",
+      "included_in_release": false,
+      "executable": false
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "conflict.partition.cp-vs-ap",
+      "conflict_type": "applicability_condition",
+      "left_item_id": "item.rfc.cp.refuse-writes",
+      "right_item_id": "item.rfc.ap.accept-writes",
+      "description": "Strict-serializability (CP) rejects minority writes during partitions, whereas eventual-convergence (AP) continues accepting writes and reconciles later.",
+      "resolution_status": "open"
+    }
+  ]
+}

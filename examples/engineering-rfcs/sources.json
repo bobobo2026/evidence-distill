@@ -1,0 +1,35 @@
+{
+  "schema_version": "evidence-distill.sources.v1",
+  "sources": [
+    {
+      "source_id": "rfc.cp-first",
+      "title": "Architecture Note A: Strong Consistency First (CP)",
+      "path": "sources/rfc-cp-first.md",
+      "version": "1.0.0",
+      "tradition_id": "school.strict-serializability",
+      "source_family_id": "family.rfc-cp",
+      "rights_scope": "public_mit",
+      "license": "MIT"
+    },
+    {
+      "source_id": "rfc.cp-first-transcript-copy",
+      "title": "Architecture Note A: Duplicate SRT Transcript (Same Family)",
+      "path": "sources/rfc-cp-copy.srt",
+      "version": "1.0.0",
+      "tradition_id": "school.strict-serializability",
+      "source_family_id": "family.rfc-cp",
+      "rights_scope": "public_mit",
+      "license": "MIT"
+    },
+    {
+      "source_id": "rfc.ap-first",
+      "title": "Architecture Note B: High Availability & Eventual Convergence (AP)",
+      "path": "sources/rfc-ap-first.md",
+      "version": "1.0.0",
+      "tradition_id": "school.eventual-convergence",
+      "source_family_id": "family.rfc-ap",
+      "rights_scope": "public_mit",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "evidence-distill.candidate-package.v1",
+  "items": [
+    {
+      "item_id": "item.sanming.storage-opening",
+      "source_id": "classic.sanming.vol5.excerpt",
+      "tradition_id": "source-witness.sanming-tonghui",
+      "atomic_type": "school_interpretation",
+      "concept_ids": ["bazi.technique.open-storage"],
+      "statement": "《三命通会》杂气财官条保留墓库在特定条件下喜透、喜冲刑的口径，同时指出身弱与冲刑太过为例外。",
+      "conditions": ["库中所藏为财官所用", "未出现身弱或冲刑太过"],
+      "exceptions": ["身弱难以承载", "冲刑太过反伤原局"],
+      "uncertainty": "high",
+      "evidence_passage_ids": ["classic.sanming.vol5.excerpt.ch.001.p0001"],
+      "supporting_quote": "保留了墓库在特定条件下喜透、喜冲刑的口径",
+      "review_status": "human_reviewed",
+      "included_in_release": true,
+      "executable": false
+    },
+    {
+      "item_id": "item.ditiansui.no-universal-opening",
+      "source_id": "classic.ditiansui.excerpt",
+      "tradition_id": "source-witness.ren-tieshao-commentary",
+      "atomic_type": "school_interpretation",
+      "concept_ids": ["bazi.technique.open-storage"],
+      "statement": "《滴天髓阐微》反对把墓库一概解释为逢冲即发，要求先看强弱、喜忌与冲是否伤根。",
+      "conditions": ["结合日主强弱喜忌判断", "检查冲是否伤及本根"],
+      "exceptions": ["不宜之冲反为害"],
+      "uncertainty": "medium",
+      "evidence_passage_ids": ["classic.ditiansui.excerpt.ch.001.p0001"],
+      "supporting_quote": "所谓墓库逢冲则发不可一概而论",
+      "review_status": "human_reviewed",
+      "included_in_release": true,
+      "executable": false
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "conflict.storage.opening-applicability",
+      "conflict_type": "applicability_condition",
+      "left_item_id": "item.sanming.storage-opening",
+      "right_item_id": "item.ditiansui.no-universal-opening",
+      "description": "两部古籍对墓库逢冲开库的适用范围与优先级存在明确分歧，系统须并列呈现而不发布「逢冲必开」通则。",
+      "resolution_status": "open"
+    }
+  ]
+}

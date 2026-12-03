@@ -1,0 +1,10 @@
+{
+  "schema_version": "evidence-distill.concepts.v1",
+  "concepts": [
+    {
+      "concept_id": "bazi.technique.open-storage",
+      "canonical_name": "墓库与开库（Storage & Clash Opening）",
+      "stable_summary": "关于辰戌丑未四库逢冲刑时所藏干支是否被引出或受损的传统解释概念。"
+    }
+  ]
+}

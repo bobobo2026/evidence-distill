@@ -9,9 +9,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/evidence-distill.svg?color=9E2F26)](https://www.npmjs.com/package/evidence-distill)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2D6A4F.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-B08946.svg)](package.json)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
+
+[**npm Package ↗**](https://www.npmjs.com/package/evidence-distill) · [**Xuanqing MCP ↗**](https://github.com/bobobo2026/xuanqing-mcp) · [**DaoKeDao Web ↗**](https://daokedaoai.com/)
 
 </div>
 
@@ -70,20 +73,20 @@ Token-Budgeted Agent Skill (build/skill/<name>/SKILL.md + references/*.md)
 
 ```bash
 # Showcase 1: Engineering RFCs (CP vs AP partition conflict + SRT dedup + prompt-injection alert)
-npx -y github:bobobo2026/evidence-distill run-all --dir examples/engineering-rfcs
+npx -y evidence-distill run-all --dir examples/engineering-rfcs
 
 # Showcase 2: Classical Chinese Scholarship (CC BY-SA 4.0 Sanming Tonghui vs Ditian Sui conflict)
-npx -y github:bobobo2026/evidence-distill run-all --dir examples/classical-chinese-texts
+npx -y evidence-distill run-all --dir examples/classical-chinese-texts
 ```
 
 ### Scaffold Your Own Auditable Knowledge Base
 
 ```bash
-npx -y github:bobobo2026/evidence-distill init         --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill ingest       --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill validate     --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill synthesize   --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill export-skill --dir ./my-kb --name my-domain-skill
+npx -y evidence-distill init         --dir ./my-kb
+npx -y evidence-distill ingest       --dir ./my-kb
+npx -y evidence-distill validate     --dir ./my-kb
+npx -y evidence-distill synthesize   --dir ./my-kb
+npx -y evidence-distill export-skill --dir ./my-kb --name my-domain-skill
 ```
 
 ### Install as an Agent Skill (Claude Code / Cursor / OpenClaw)

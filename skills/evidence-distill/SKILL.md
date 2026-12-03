@@ -20,11 +20,11 @@ Never publish raw LLM summaries directly. Treat every book, OCR dump, subtitle, 
 ## Quick CLI Commands
 
 ```bash
-npx -y github:bobobo2026/evidence-distill init --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill ingest --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill validate --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill synthesize --dir ./my-kb
-npx -y github:bobobo2026/evidence-distill export-skill --dir ./my-kb
+npx -y evidence-distill init --dir ./my-kb
+npx -y evidence-distill ingest --dir ./my-kb
+npx -y evidence-distill validate --dir ./my-kb
+npx -y evidence-distill synthesize --dir ./my-kb
+npx -y evidence-distill export-skill --dir ./my-kb
 ```
 
 ## Non-Negotiable Rules

@@ -9,8 +9,11 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml)
+[![npm 版本](https://img.shields.io/npm/v/evidence-distill.svg?color=9E2F26)](https://www.npmjs.com/package/evidence-distill)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2D6A4F.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-B08946.svg)](package.json)
+
+[**npm 包主页 ↗**](https://www.npmjs.com/package/evidence-distill) · [**玄清 MCP ↗**](https://github.com/bobobo2026/xuanqing-mcp) · [**道可道 Web ↗**](https://daokedaoai.com/)
 
 </div>
 
@@ -32,10 +35,10 @@
 
 ```bash
 # 示例 1：分布式架构 RFC（CP vs AP 冲突并列 + SRT 同源零权重去重 + Prompt 注入预警）
-npx -y github:bobobo2026/evidence-distill run-all --dir examples/engineering-rfcs
+npx -y evidence-distill run-all --dir examples/engineering-rfcs
 
 # 示例 2：中文古籍跨书冲突（CC BY-SA 4.0《三命通会》vs《滴天髓阐微》墓库开库）
-npx -y github:bobobo2026/evidence-distill run-all --dir examples/classical-chinese-texts
+npx -y evidence-distill run-all --dir examples/classical-chinese-texts
 
 # 安装为 Claude Code / Cursor / OpenClaw Agent Skill
 npx skills add https://github.com/bobobo2026/evidence-distill --skill evidence-distill

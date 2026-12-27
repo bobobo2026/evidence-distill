@@ -1,30 +1,29 @@
-<div align="center">
+# evidence-distill
 
-# `evidence-distill`
+**Should a replica accept writes during a network partition?** The ledger says no. The shopping cart says yes. Keep both answers in an agent-readable Markdown file, each with its source and the conditions where it applies.
 
-### Audit-Grade Book &amp; Long-Corpus Distillation Framework for AI Agents
+[Read the generated result](examples/engineering-rfcs/RESULT.md) · [Inspect the candidate](examples/engineering-rfcs/candidates/partition-handling.json) · [简体中文](README.zh-CN.md)
 
-**Provenance Anchors · Prompt-Injection Firewall · Multi-School Conflict Isolation · Zero-Weight Dedup · 9 Release Gates · Incremental Concept Dossiers**
+## Try it on two conflicting RFCs
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+Use Node.js 22+ and npm. The example ships in the repository. It needs no package install or model key.
 
-[![CI](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/evidence-distill.svg?color=9E2F26)](https://www.npmjs.com/package/evidence-distill)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2D6A4F.svg)](LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-B08946.svg)](package.json)
-[![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
+```sh
+git clone --depth 1 https://github.com/bobobo2026/evidence-distill.git
+cd evidence-distill
+npm run demo:rfc
+```
 
-[**npm Package ↗**](https://www.npmjs.com/package/evidence-distill) · [**Xuanqing MCP ↗**](https://github.com/bobobo2026/xuanqing-mcp) · [**DaoKeDao Web ↗**](https://daokedaoai.com/)
+| Input | What to check in the result |
+| --- | --- |
+| [A ledger](examples/engineering-rfcs/sources/rfc-cp-first.md#L3) and [a cart](examples/engineering-rfcs/sources/rfc-ap-first.md#L3) | Two independent witnesses. Partition behavior remains `contested`. |
+| [A subtitle copy](examples/engineering-rfcs/sources/rfc-cp-copy.srt) | One duplicate. It adds no weight to the ledger's position. |
 
-</div>
-
----
+Open `examples/engineering-rfcs/build/skill/engineering-rfcs-distilled/SKILL.md` for the index. The supplied candidates are hand-authored. The pipeline validates their source anchors and builds references. Extraction and final review are separate steps.
 
 ## Why `evidence-distill`?
 
-Book-to-Skill compilers (`book-to-skill`, `cangjie-skill`) proved that compiling books and transcripts into structured `SKILL.md` knowledge packs beats stuffing millions of raw tokens into naive RAG.
-
-**But when you move from casual tutorials to high-stakes or contested domains** — legal codes, clinical guidelines, financial research, distributed-systems RFCs, or classical scholarship — plain summarization breaks in 5 predictable ways:
+When summarizing a long corpus, look for five common errors.
 
 1. **Silent Quote Fabrication**: Summaries paraphrase aggressively until nobody can tell what the original book actually said.
 2. **Flattening Conflicting Schools**: When Source A and Source B disagree, LLMs average them into one misleading consensus.
@@ -67,17 +66,9 @@ Token-Budgeted Agent Skill (build/skill/<name>/SKILL.md + references/*.md)
 
 ---
 
-## 30-Second Quickstart (Zero Dependencies, Node >= 22)
+## A second example
 
-### Run the 2 Built-In End-to-End Showcases
-
-```bash
-# Showcase 1: Engineering RFCs (CP vs AP partition conflict + SRT dedup + prompt-injection alert)
-npx -y evidence-distill run-all --dir examples/engineering-rfcs
-
-# Showcase 2: Classical Chinese Scholarship (CC BY-SA 4.0 Sanming Tonghui vs Ditian Sui conflict)
-npx -y evidence-distill run-all --dir examples/classical-chinese-texts
-```
+Run `npm run demo:classics` from the same checkout to compare two classical Chinese texts. See [the source list](examples/classical-chinese-texts/sources.json) for attribution and reuse terms.
 
 ### Scaffold Your Own Auditable Knowledge Base
 
@@ -107,12 +98,12 @@ Every candidate package passes through deterministic verification in [`src/gates
 
 ---
 
-## Battle-Tested In Production
+## Related projects
 
 `evidence-distill` was extracted from the real-world classical scholarship knowledge base behind the **Xuanqing Open-Source Ecosystem**:
 
 - **[`xuanqing-mcp`](https://github.com/bobobo2026/xuanqing-mcp)** — Verifiable BaZi & Ziwei MCP Server, Agent Skill & Ink Relation Poster Generator.
-- **[`xuanqing-tianji-knowledge`](https://github.com/bobobo2026/xuanqing-tianji-knowledge)** — 278 CC BY-SA 4.0 classical excerpts + 60-case `Fate-Hallucination-Bench` v1.0.
+- **[`xuanqing-tianji-knowledge`](https://github.com/bobobo2026/xuanqing-tianji-knowledge)** — Classical excerpts and the `Fate-Hallucination-Bench` evaluation set.
 
 ## License
 

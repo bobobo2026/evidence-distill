@@ -1,23 +1,22 @@
-<div align="center">
+# evidence-distill
 
-# `evidence-distill`
+**网络分区时，还能不能接受写入？** 示例里的账本要求拒绝写入，购物车允许先写后合并。把两条意见、各自的适用条件和原文出处一起保存在 Agent 能查阅的 Markdown 里。
 
-### 面向 AI Agent 的「审计级」书籍与长语料蒸馏框架
+[看生成结果](examples/engineering-rfcs/RESULT.md) · [看候选数据](examples/engineering-rfcs/candidates/partition-handling.json) · [English](README.md)
 
-**行级出处锚点 · 防书籍 Prompt 注入 · 多流派冲突隔离 · 同源副本零权重 · 9 道发布门禁 · 概念增量综合**
+## 跑一次示例
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+使用 Node.js 22 及以上版本和 npm。示例随仓库提供，不需要安装依赖或配置模型。
 
-[![CI](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/evidence-distill/actions/workflows/ci.yml)
-[![npm 版本](https://img.shields.io/npm/v/evidence-distill.svg?color=9E2F26)](https://www.npmjs.com/package/evidence-distill)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2D6A4F.svg)](LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-B08946.svg)](package.json)
+```sh
+git clone --depth 1 https://github.com/bobobo2026/evidence-distill.git
+cd evidence-distill
+npm run demo:rfc
+```
 
-[**npm 包主页 ↗**](https://www.npmjs.com/package/evidence-distill) · [**玄清 MCP ↗**](https://github.com/bobobo2026/xuanqing-mcp) · [**道可道 Web ↗**](https://daokedaoai.com/)
+用三份输入验证一个判断。两份示例 RFC 意见相反，第三份是字幕副本。终端应显示 `primary_sources: 2`、`duplicate_sources: 1`，网络分区专题的状态为 `contested`。打开 `examples/engineering-rfcs/build/skill/engineering-rfcs-distilled/SKILL.md` 查看索引。
 
-</div>
-
----
+示例已提供人工整理的候选条目。程序检查出处和冲突，再生成专题。它不会自动替你读完整本书或审核观点。
 
 ## 为什么需要 `evidence-distill`？
 
@@ -31,17 +30,8 @@
 
 **`evidence-distill`** 提炼自[玄清（Xuanqing MCP）](https://github.com/bobobo2026/xuanqing-mcp)与[道可道（daokedaoai.com）](https://daokedaoai.com/)的生产级知识库蒸馏底座，**零第三方依赖**，用 9 道确定性发布门禁把长语料编译为可追溯、可增量重建的概念专题（Concept Dossier）与按需加载的 Agent Skill。
 
-## 30 秒快速体验
+## 再试中文古籍
 
-```bash
-# 示例 1：分布式架构 RFC（CP vs AP 冲突并列 + SRT 同源零权重去重 + Prompt 注入预警）
-npx -y evidence-distill run-all --dir examples/engineering-rfcs
-
-# 示例 2：中文古籍跨书冲突（CC BY-SA 4.0《三命通会》vs《滴天髓阐微》墓库开库）
-npx -y evidence-distill run-all --dir examples/classical-chinese-texts
-
-# 安装为 Claude Code / Cursor / OpenClaw Agent Skill
-npx skills add https://github.com/bobobo2026/evidence-distill --skill evidence-distill
-```
+在同一仓库根目录运行 `npm run demo:classics`，对照《三命通会》和《滴天髓阐微》的示例。示例授权范围见[来源清单](examples/classical-chinese-texts/sources.json)。
 
 详细文档与 9 道发布门禁请参见 [English README](README.md) 与 [`skills/evidence-distill/references/release-gates.md`](skills/evidence-distill/references/release-gates.md)。
